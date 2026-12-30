@@ -20,7 +20,7 @@ The trade-off is more false alarms, which we accept so that we miss fewer real e
 
 ## Try the prototype
 
-[Open the live prototype](https://iamtanishqq.github.io/countersign/prototype/)
+[Open the live prototype](https://countersign-tanishq-arya.vercel.app/)
 
 To run a downloaded copy, open `prototype/index.html` in a browser. No installation is needed.
 
