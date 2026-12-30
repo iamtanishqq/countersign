@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Countersign: invoice review</title>
+<meta name="description" content="A clickable prototype that shows which checks ran on each vendor invoice, and records your decision.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2315202b'/><path d='M8 17l5 5 11-13' fill='none' stroke='%23ffcf33' stroke-width='4'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar">
+  <a class="brand" href="#/queue">Countersign</a>
+  <nav aria-label="Main"><a href="#/queue" data-nav="queue">Invoices</a><a href="#/log" data-nav="log">Decision log</a></nav>
+  <label>Demo: play as <select id="role"><option value="ops">Ops Manager</option><option value="fd">Finance Director</option></select></label>
+</div></header>
+<aside id="guide" aria-label="Prototype guide"></aside>
+<main id="app"></main>
+<footer><details><summary>About this prototype</summary>
+  <p class="small">The invoices are fictional. The AI reading step and the vendor's replies are simulated. The checks, totals, track record and log are calculated live from your choices. Anyone can switch roles here; a real product would use separate logins. Nothing is sent or paid, and your progress stays in this browser.</p>
+  <button class="link small" data-act="guide">Show or hide the prototype guide</button><br>
+  <button class="link small" data-act="restart">Start over</button>
+</details></footer>
+<dialog id="reset" aria-labelledby="resettitle"><h2 id="resettitle">Start over?</h2><p id="resetnote"></p><div class="acts"><button class="btn main" data-act="reset">Clear and start over</button><button class="btn" data-act="keepgoing" autofocus>Keep going</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
